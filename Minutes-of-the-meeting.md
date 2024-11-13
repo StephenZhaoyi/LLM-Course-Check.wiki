@@ -1,4 +1,4 @@
-#  Conference 10.29 (Minute taker: Rui)
+#  Meeting 10.29 (Minute taker: Rui)
 
 **Zhaoyi:**
 
